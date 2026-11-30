@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use or adapt TOKADI, please cite it as below."
+type: software
+title: "TOKADI: Open hardware, firmware and build files of an inclusive floor robot"
+version: 1.0.0
+date-released: 2026-11-30
+authors:
+  - family-names: Bilgin
+    given-names: Mustafa
+    affiliation: University of Duisburg-Essen
+    orcid: "https://orcid.org/0000-0003-3830-9436"
+doi: 10.5281/zenodo.24676886
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/robomustib/tokadi"
+url: "https://www.robots4inclusion.eu"
+abstract: >-
+  TOKADI is a low-cost, button-programmable floor robot for inclusive primary
+  education. The repository contains the 3D print files (STL), the complete 3D
+  model, the Arduino firmware, wiring diagrams, a bill of materials and the
+  contents list of an assembly suitcase. It was developed at the University of
+  Duisburg-Essen in the Erasmus+ project Robots4Inclusion
+  (2023-1-DE01-KA220-HED-000154146), Results R4.2 and R4.4.
+keywords:
+  - educational robotics
+  - inclusive education
+  - primary school
+  - computational thinking
+  - open hardware
+  - 3D printing
+  - Arduino
+  - Erasmus+
+references:
+  - type: software
+    title: "TOKADI Robot Simulator: The Digital Twin for Inclusive Learning"
+    version: "1.0"
+    authors:
+      - family-names: Bilgin
+        given-names: Mustafa
+    year: 2025
+    doi: 10.5281/zenodo.18074727
